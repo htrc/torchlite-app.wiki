@@ -1,0 +1,1 @@
+Widgets have two parts: a back end and a front end.
