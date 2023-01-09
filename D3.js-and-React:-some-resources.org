@@ -1,0 +1,3 @@
+  - [[https://react-d3-library.github.io/][react d3 library]]
+  - [[https://blog.griddynamics.com/using-d3-js-with-react-js-an-8-step-comprehensive-manual/][Using D3.js with React.js: An 8-step comprehensive manual]]
+  - [[https://blog.logrocket.com/getting-started-d3-js-react/][Getting started with D3.js and React]]
