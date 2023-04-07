@@ -35,7 +35,7 @@ projections onto a visible surface.  A widget has two components:
 These components are separable and can be mixed and matched: a projector can be tuned to generate projections by creating a data frame and associating index values with affordances.  The resulting projection can be serialized (expressed as data that can be stored and reconstituted), or it can be transmitted to any renderer whose input schema matches the index.
 
 #+CAPTION: Architecture of a Torchlite Widget
-[[file:./widget.png]]
+[[./widget.png]]
 
 For example, a projector might use our weight database to fill a data frame whose indices are weight and date, then generate a projection, a data structure with two parts: the dataframe and the mapping of index values to affordances.  That projection could then be passed to a number of different renderers: a line chart renderer; a bar chart renderer, etc.
 
